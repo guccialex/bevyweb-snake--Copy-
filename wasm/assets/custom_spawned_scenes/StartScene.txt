@@ -1,0 +1,1732 @@
+(
+  resources: {},
+  entities: {
+    4294966425: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (-7.0230155, -0.00087994896, -5.0181932),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Scalable": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966426: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (1.0, 4.0, -8.0),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Scalable": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+        "game::single_file_plugins::delete_entities_overlapping_with::DeleteEntitiesOverlappingWith": (),
+      },
+    ),
+    4294966427: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (1.0, 5.0, -8.0),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Scalable": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+        "game::single_file_plugins::delete_entities_overlapping_with::DeleteEntitiesOverlappingWith": (),
+      },
+    ),
+    4294966428: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (1.0, 6.0, -8.0),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Scalable": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+        "game::single_file_plugins::delete_entities_overlapping_with::DeleteEntitiesOverlappingWith": (),
+      },
+    ),
+    4294966429: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (8.0, 10.0, -9.0),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Scalable": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+        "game::single_file_plugins::delete_entities_overlapping_with::DeleteEntitiesOverlappingWith": (),
+      },
+    ),
+    4294966430: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (-6.002513, 0.011717495, -5.0023184),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Scalable": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966431: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (-7.9973497, -0.01200237, -5.023618),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Scalable": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966432: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (-6.0125523, -0.018084647, -6.0018272),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966433: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (-6.9927607, 0.008762972, -5.999468),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966434: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (0.0, 0.0, -11.0),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+        "game::single_file_plugins::fruit::Fruit": (),
+      },
+    ),
+    4294966435: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (-6.9884143, 0.003501365, -9.960732),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966436: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (-8.008647, -0.0010188073, -5.976548),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966437: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (-8.005965, 0.012254614, -9.980196),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966438: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (-8.0, 1.0, -10.0),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+        "game::single_file_plugins::fruit::Fruit": (),
+      },
+    ),
+    4294966439: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (-6.003388, 1.0094913, -14.019776),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Scalable": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966440: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (-8.0020685, 0.0026289783, -12.964388),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966441: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (-6.9916663, 0.0003785491, -12.99834),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966442: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (-6.9723954, 0.97288406, -14.001933),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Scalable": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966443: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (-6.998662, 1.9947248, -14.026813),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Scalable": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966444: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (-5.9990487, 1.991373, -15.013278),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Scalable": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966445: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (-8.0207, 2.003439, -15.031501),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Scalable": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966446: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (-6.013719, 2.0252626, -14.013382),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Scalable": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966447: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (-8.025352, 2.0211537, -14.002312),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Scalable": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966448: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (-8.027256, 1.0163195, -14.026969),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Scalable": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966449: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (-5.965752, 0.017680706, -13.029445),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966450: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (-6.9727583, 2.020546, -14.997039),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Scalable": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966451: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (-5.992065, 0.021107212, -7.000827),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966452: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (-7.0037766, -0.009243209, -6.986521),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966453: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (1.9897006, 7.978507, -9.982062),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966454: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (1.9868383, 7.979502, -8.972968),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966455: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (1.9875998, 7.990373, -7.979824),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966456: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (0.98116773, 8.0167675, -10.010992),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966457: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (0.9835851, 8.006233, -9.010922),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966458: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (-0.029070865, 7.973999, -8.976646),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966459: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (-0.012669794, 7.9859033, -7.9884152),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966460: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (-7.9922953, -0.0075063203, -7.017076),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966461: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (0.98506945, 7.981294, -8.019565),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966462: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (-8.0, 3.0, -14.0),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+        "game::single_file_plugins::fruit::Fruit": (),
+      },
+    ),
+    4294966463: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (-5.0208926, 2.9751587, -14.998554),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966464: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (-4.0182414, 1.9852337, -14.9908495),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966465: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (-3.0114222, 2.0235314, -14.981749),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966466: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (1.0, 9.0, -10.0),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+        "game::single_file_plugins::fruit::Fruit": (),
+      },
+    ),
+    4294966467: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (-2.0, 3.0, -15.0),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+        "game::single_file_plugins::fruit::Fruit": (),
+      },
+    ),
+    4294966468: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (-2.007697, 2.0042567, -14.999909),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966469: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (0.98774576, 2.9685078, -14.021645),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966470: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (1.0082501, 3.9894705, -16.011295),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966471: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (-0.9774254, 3.0244064, -15.990472),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966472: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (8.994539, 8.03324, -10.96657),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966473: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (0.99654996, 4.97782, -14.002897),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Scalable": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966474: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (6.990259, 7.0275917, -13.988503),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966475: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (-0.973967, 3.0164766, -14.014374),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966476: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (2.0263286, 2.9866838, -14.012787),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966477: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (1.0172879, 2.9785955, -16.001045),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966478: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (9.001482, 8.013323, -14.00741),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966479: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (3.994089, 3.0011234, -15.025041),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966480: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (0.98302877, 2.9815304, -14.996009),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966481: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (7.9628105, 3.0112126, -14.990298),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966482: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (6.9759345, 6.0109916, -16.015364),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966483: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (7.9844027, 7.011942, -14.010159),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966484: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (8.007329, 5.0207067, -14.990224),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966485: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (9.021339, 3.9943554, -13.981621),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966486: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (9.01836, 7.98417, -11.984648),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966487: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (0.99803996, 4.982082, -15.008849),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966488: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (7.994687, 3.9743867, -15.036774),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966489: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (0.9986279, 4.9747825, -15.993005),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Scalable": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966490: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (8.024591, 6.9718823, -15.020709),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966491: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (8.015249, 7.9951906, -14.987786),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966492: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (7.991495, 6.0222816, -14.975613),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966493: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (2.008924, 3.0263662, -16.002417),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966494: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (1.0375353, 3.9991665, -14.010431),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966495: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (0.027423684, 2.974055, -14.983737),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966496: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (0.013772858, 2.979475, -13.968635),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966497: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (0.0074087568, 2.9823563, -15.980055),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966498: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (1.0075415, 6.0093274, -14.002381),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966499: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (1.0013585, 6.0065107, -15.988051),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966500: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (8.99988, 7.9925585, -14.966398),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966501: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (5.993181, 3.0092654, -14.981475),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966502: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (0.98842967, 5.976787, -14.993396),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Scalable": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966503: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (1.9976814, 2.9879813, -15.009744),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966504: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (5.0060062, 2.9820914, -14.007235),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966505: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (0.9798671, 4.0124693, -15.00738),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Scalable": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966506: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (8.988883, 7.9950705, -12.984489),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966507: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (6.9746957, 3.0050828, -14.987515),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966508: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (-0.032252274, 8.025622, -9.994794),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966509: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (-1.014843, 3.0296547, -15.009924),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966510: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (9.010733, 5.0266857, -16.007898),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966511: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (-4.9960947, 8.027987, -9.981535),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966512: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (3.01017, 6.9995937, -8.999306),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966513: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (-4.986169, 7.978118, -9.004649),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966514: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (-5.020768, 8.006504, -7.986426),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966515: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (-1.0146765, 1.9940168, -14.993619),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966516: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (-7.982407, 8.005726, -12.015664),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Scalable": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966517: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (-7.026288, 8.01409, -8.983688),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Scalable": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966518: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (-6.0263343, 7.9957514, -9.008332),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Scalable": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966519: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (-5.967327, 8.021418, -8.011618),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Scalable": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966520: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (-7.0159774, 7.9970226, -12.012065),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Scalable": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966521: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (-6.01633, 7.986732, -9.983588),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Scalable": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966522: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (-6.004334, -0.027966993, -9.004735),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966523: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (0.97894716, 3.0038617, -7.9986353),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Scalable": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966524: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (0.99044496, 1.0188596, -7.970731),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Scalable": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966525: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (1.0301328, 0.028058901, -8.00484),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Scalable": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966526: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (-7.9868026, 7.982301, -14.025591),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Scalable": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966527: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (-4.9999347, 7.9888487, -12.003106),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Scalable": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966528: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (-6.021641, 7.998376, -14.004254),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Scalable": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966529: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (-5.0308466, 8.022086, -12.977216),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Scalable": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966530: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (1.014875, 2.001452, -7.9998984),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Scalable": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966531: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (-6.9828568, 7.9752126, -14.027439),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Scalable": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966532: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (-5.9998302, 10.987657, -13.021233),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966533: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (4.016095, 16.007866, -8.982304),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966534: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (4.008802, 15.014232, -9.019598),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966535: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (3.9918332, 13.985406, -9.004343),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966536: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (-5.009714, 11.001129, -13.003319),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966537: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (-5.9899883, 10.965838, -14.014467),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966538: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (0.013148177, 10.990401, -9.001485),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966539: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (-2.9998903, 11.001964, -9.999894),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966540: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (2.9706335, 11.981236, -9.015432),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966541: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (4.014402, 12.994956, -8.979581),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966542: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (3.028683, 12.984538, -9.013776),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966543: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (2.9711492, 11.009979, -9.01348),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966544: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (1.9933285, 10.994727, -9.000349),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966545: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (0.99809307, 10.991936, -9.016524),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966546: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (3.009775, 7.0012326, -7.022567),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966547: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (2.0, 7.0, -8.0),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+        "game::single_file_plugins::fruit::Fruit": (),
+      },
+    ),
+    4294966548: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (-7.0300074, 0.012418071, -9.001102),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966549: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (6.9899297, 7.014057, -15.012323),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Scalable": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966550: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (8.008025, 4.0295224, -13.9735775),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Scalable": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966551: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (7.9989376, 6.00787, -16.007353),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Scalable": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966552: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (9.012704, 10.024345, -8.983072),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Scalable": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966553: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (8.991978, 9.024678, -9.986698),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Scalable": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966554: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (9.005853, 5.0307097, -15.003064),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Scalable": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966555: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (-5.9904404, 10.969516, -11.979367),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+        "game::single_file_plugins::delete_entities_overlapping_with::DeleteEntitiesOverlappingWith": (),
+      },
+    ),
+    4294966556: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (-4.965938, 10.995631, -12.010135),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+        "game::single_file_plugins::delete_entities_overlapping_with::DeleteEntitiesOverlappingWith": (),
+      },
+    ),
+    4294966557: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (-4.9776316, 9.9980955, -13.973137),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+        "game::single_file_plugins::delete_entities_overlapping_with::DeleteEntitiesOverlappingWith": (),
+      },
+    ),
+    4294966558: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (-7.9927707, -0.030013755, -8.999824),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966559: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (-4.98066, 7.9869304, -13.990638),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Scalable": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+        "game::single_file_plugins::delete_entities_overlapping_with::DeleteEntitiesOverlappingWith": (),
+      },
+    ),
+    4294966560: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (9.0, 11.0, -9.0),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+        "game::single_file_plugins::delete_entities_overlapping_with::DeleteEntitiesOverlappingWith": (),
+        "game::single_file_plugins::fruit::Fruit": (),
+      },
+    ),
+    4294966561: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (-5.994568, -0.027730348, -9.973412),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+      },
+    ),
+    4294966562: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (1.0, 7.0, -14.0),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+        "game::single_file_plugins::delete_entities_overlapping_with::DeleteEntitiesOverlappingWith": (),
+      },
+    ),
+    8589933559: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (-6.0, 9.0, -14.0),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+        "game::single_file_plugins::delete_entities_overlapping_with::DeleteEntitiesOverlappingWith": (),
+      },
+    ),
+    158913789219: (
+      components: {
+        "bevy_transform::components::transform::Transform": (
+          translation: (1.0, 8.0, -14.0),
+          rotation: (0.0, 0.0, 0.0, 1.0),
+          scale: (1.0, 1.0, 1.0),
+        ),
+        "game::physics::Physical": (),
+        "game::physics::Wall": (),
+        "game::scenes::scene_saving_and_loading::saving::SaveEntity": (),
+        "game::single_file_plugins::delete_entities_overlapping_with::DeleteEntitiesOverlappingWith": (),
+      },
+    ),
+  },
+)

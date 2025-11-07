@@ -1,0 +1,38 @@
+[workspace]
+resolver = "2"
+members = ["game", "server"]
+
+# Fast local builds; keep deps optimized
+[profile.dev]
+opt-level = 1
+debug = 0
+incremental = true
+panic = "abort"
+
+# [profile.dev.package."*"]
+# opt-level = 3
+
+# [profile.dev.build-override]
+# opt-level = 0
+
+# # Native release (server, etc.)
+# [profile.release]
+# lto = "thin"
+# codegen-units = 1
+# opt-level = 3
+# incremental = false
+# debug = false
+
+# Web perf build (use with --profile wasm-release)
+[profile.wasm-release]
+inherits = "release"
+opt-level = 3
+strip = "debuginfo"
+panic = "abort"
+
+# Web fast-debug build (use with --profile wasm-dev)
+[profile.wasm-dev]
+inherits = "dev"
+
+# [profile.wasm-dev.package."*"]
+# opt-level = 2

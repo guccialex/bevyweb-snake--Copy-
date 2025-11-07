@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Snake Forever Adventure</title>
+
+  <link data-trunk rel="copy-dir" href="assets/" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body { margin: 0; background: #000; overflow: hidden; }
+
+    /* Checkerboard page background */
+    #page-bg {
+      position: fixed; inset: 0;
+      background: linear-gradient(
+        135deg,
+        #fff 0%, #fff 49%,
+        #000 49%, #000 51%,
+        #fff 51%, #fff 100%
+      ) repeat;
+      background-size: 20px 20px;
+      z-index: -1; pointer-events: none;
+    }
+
+    /* Game container */
+    #game-root {
+      position: relative;
+      width: 100%;
+      height: 100dvh;
+      display: grid;
+      place-items: stretch;
+    }
+
+    /* Canvas */
+    #bevy-canvas, canvas {
+      display: block;
+      width: 100%;
+      height: 100%;
+      background: #fff;
+      touch-action: none;
+      -webkit-user-select: none;
+      user-select: none;
+      -webkit-tap-highlight-color: transparent; /* remove mobile tap flash */
+    }
+
+    /* Remove focus ring/outline around the game */
+    #bevy-canvas,
+    #bevy-canvas:focus,
+    #bevy-canvas:focus-visible,
+    #game-root:focus,
+    canvas:focus,
+    canvas:focus-visible {
+      outline: none !important;
+      box-shadow: none !important;
+      border: none !important;
+    }
+
+    /* Overlay controls */
+    #overlay {
+      position: absolute; top: 12px; right: 12px;
+      display: flex; gap: 8px;
+      z-index: 2; pointer-events: auto;
+    }
+    .overlay-btn {
+      padding: 6px 10px; font-size: 14px; line-height: 1;
+      border-radius: 8px;
+      border: 1px solid rgba(255,255,255,0.25);
+      background: rgba(0,0,0,0.5);
+      color: #fff; cursor: pointer;
+      transition: background 120ms ease-in-out;
+    }
+    .overlay-btn:hover,
+    .overlay-btn:focus-visible { background: rgba(0,0,0,0.65); }
+
+    /* Start overlay */
+    #start-prompt {
+      position: absolute; inset: 0;
+      display: grid; place-content: center;
+      padding: 24px;
+      background: rgba(0,0,0,0.85);
+      color: #fff; z-index: 3;
+      cursor: pointer; user-select: none;
+    }
+    #start-prompt.hidden { display: none; }
+
+    #start-prompt .start-content {
+      display: flex; flex-direction: column; gap: 1.25rem;
+      max-width: 420px; text-align: center;
+    }
+
+    .start-instructions {
+      font-size: 1rem; line-height: 1.4;
+      color: rgba(255,255,255,0.85); margin: 0;
+    }
+
+    .start-label {
+      place-self: center; display: inline-block;
+      font-size: .85rem; text-transform: uppercase; letter-spacing: .4em;
+      padding: .75rem 1.5rem; border-radius: 999px;
+      background: rgba(255,255,255,0.08);
+      color: rgba(255,255,255,0.8);
+    }
+  </style>
+</head>
+
+<body>
+  <div id="page-bg" aria-hidden="true"></div>
+
+  <main id="game-root" role="application">
+    <section id="start-prompt" role="button" tabindex="0">
+      <div class="start-content">
+        <p class="start-instructions">
+          Use the arrow keys to move. Press Q / E to rotate the camera left or right,
+          W to toggle the pivot angle, and 2 to zoom in or out.
+        </p>
+        <span class="start-label">play</span>
+      </div>
+    </section>
+
+    <nav id="overlay" aria-label="Game controls">
+      <button id="fullscreen-button" class="overlay-btn" type="button" title="Fullscreen (Esc to exit)">
+        Fullscreen
+      </button>
+    </nav>
+  </main>
+
+  <script type="module">
+    const el = {
+      root: document.getElementById('game-root'),
+      start: document.getElementById('start-prompt'),
+      fsBtn: document.getElementById('fullscreen-button'),
+    };
+    if (!el.root) throw new Error('Missing #game-root');
+
+    let canvas = null;
+    const state = { started: false };
+    const ro = typeof ResizeObserver === 'function' ? new ResizeObserver(() => fit()) : null;
+
+    // Safe addEventListener with options fallback (older webviews)
+    function on(target, type, handler, opts) {
+      try { target.addEventListener(type, handler, opts); }
+      catch { target.addEventListener(type, handler); }
+    }
+
+    function fit() {
+      if (!canvas) return;
+      const r = el.root.getBoundingClientRect();
+      const dpr = Math.max(1, window.devicePixelRatio || 1);
+      canvas.style.width = `${r.width}px`;
+      canvas.style.height = `${r.height}px`;
+      const w = Math.max(1, (r.width * dpr) | 0);
+      const h = Math.max(1, (r.height * dpr) | 0);
+      if (canvas.width !== w) canvas.width = w;
+      if (canvas.height !== h) canvas.height = h;
+    }
+
+    function startResizing() {
+      ro?.observe(el.root);
+      on(window, 'resize', fit);
+      on(window, 'orientationchange', () => setTimeout(fit, 0));
+    }
+
+    async function toggleFullscreen() {
+      const t = el.root, any = /** @type {any} */(t);
+      try {
+        if (document.fullscreenElement) await document.exitFullscreen();
+        else if (t.requestFullscreen) await t.requestFullscreen();
+        else if (any.webkitRequestFullscreen) any.webkitRequestFullscreen(); // Safari
+      } catch (e) { console.warn('Fullscreen failed:', e); }
+      setTimeout(fit, 0);
+    }
+
+    async function unlockAudio() {
+      const Ctx = window.AudioContext || window.webkitAudioContext;
+      if (!Ctx) return;
+      try {
+        const ctx = (window.__bevyUnlockCtx ??= new Cctx());
+      } catch {}
+      try {
+        const ctx = (window.__bevyUnlockCtx ??= new Ctx());
+        if (ctx.state === 'suspended') await ctx.resume();
+      } catch (e) { console.warn('Audio unlock failed:', e); }
+    }
+
+    async function startGame(init) {
+      if (state.started) return;
+      state.started = true;
+      el.start?.classList.add('hidden');
+
+      await unlockAudio();
+
+      try {
+        await init();
+      } catch (e) {
+        state.started = false;
+        el.start?.classList.remove('hidden');
+        console.error('Bevy init failed:', e);
+        return;
+      }
+
+      canvas = el.root.querySelector('#bevy-canvas')
+        || document.querySelector('#bevy-canvas')
+        || document.querySelector('canvas')
+        || document.createElement('canvas');
+
+      if (canvas.id !== 'bevy-canvas') canvas.id = 'bevy-canvas';
+      if (canvas.parentElement !== el.root) el.root.append(canvas);
+
+      fit();
+      startResizing();
+      canvas.focus?.();
+    }
+
+    function wireUI(init) {
+      el.fsBtn && on(el.fsBtn, 'click', toggleFullscreen);
+
+      const controller = (typeof AbortController === 'function') ? new AbortController() : null;
+      const signal = controller?.signal;
+
+      const attemptStart = (ev) => {
+        if (ev?.type === 'pointerdown' || ev?.type === 'touchstart') ev.preventDefault?.();
+        startGame(init);
+        if (state.started) controller?.abort?.();
+      };
+
+      // Broad gesture coverage (older webviews can miss Pointer Events)
+      if (el.start) {
+        on(el.start, 'pointerdown', attemptStart, { signal, passive: false });
+        on(el.start, 'touchstart', attemptStart, { signal, passive: false });
+        on(el.start, 'click',       attemptStart, { signal });
+      }
+      on(window, 'keydown', (e) => {
+        if (e.defaultPrevented || e.key === 'Tab') return;
+        attemptStart(e);
+      }, { signal });
+    }
+
+    async function bootstrap() {
+      const mod = await import('./target/bevy_game.js');
+      const init = mod.default ?? mod;
+      wireUI(init);
+    }
+
+    bootstrap().catch((e) => console.error('Bootstrap failed:', e));
+  </script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+/target
+/servingfiles
+/data/servingfiles
+.env
+/game/assets
+/tracy
+my_capture.tracy
+
+
+wasm/target/bevy_game_bg.wasm
+wasm/target
+wasm-opt
+
+.clinerules
